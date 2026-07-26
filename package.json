@@ -204,20 +204,20 @@
     }
   ],
   "dependencies": {
-    "@raycast/api": "^1.99.3"
+    "@raycast/api": "^1.85.2"
   },
   "devDependencies": {
     "@raycast/eslint-config": "^2.0.4",
     "@raycast/utils": "^1.8.0",
     "@types/node": "^18.8.3",
     "@types/react": "^19.1.6",
-    "e2b": "^2.31.0",
-    "tsx": "^4.19.0",
     "@types/react-dom": "^19.1.2",
     "@typescript-eslint/eslint-plugin": "^8.29.1",
     "@typescript-eslint/parser": "^8.29.1",
-    "eslint": "^9.24.0",
+    "e2b": "^2.31.0",
+    "eslint": "^10.8.0",
     "prettier": "^3.5.3",
+    "tsx": "^4.19.0",
     "typescript": "^5.0.0"
   },
   "scripts": {
@@ -229,9 +229,13 @@
     "publish": "npx @raycast/api@latest publish",
     "e2b:build:dev": "cd whisper-dictation && tsx build.dev.ts",
     "e2b:build:prod": "cd whisper-dictation && tsx build.prod.ts"
-
   },
   "platforms": [
     "macOS"
-  ]
+  ],
+  "allowScripts": {
+    "esbuild@0.25.12": true,
+    "fsevents@2.3.3": true,
+    "@raycast/api@1.85.2": true
+  }
 }
