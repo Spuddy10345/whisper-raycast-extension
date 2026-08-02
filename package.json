@@ -204,11 +204,12 @@
     }
   ],
   "dependencies": {
-    "@raycast/api": "^1.85.2"
+    "@raycast/api": "^1.104.23",
+    "cross-fetch": "^4.1.0"
   },
   "devDependencies": {
     "@raycast/eslint-config": "^2.0.4",
-    "@raycast/utils": "^1.8.0",
+    "@raycast/utils": "^2.2.7",
     "@types/node": "^18.8.3",
     "@types/react": "^19.1.6",
     "@types/react-dom": "^19.1.2",
